@@ -15,7 +15,7 @@
 
 1. go to management portal
 2. select a user and click on edit
-3. update information in a editing aera
+3. update information in a editing area
 4. click on save
 
 
